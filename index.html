@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember &amp; Olive — Wood-Fired Mediterranean, Downtown</title>
+    <meta name="description"
+        content="Ember & Olive is a wood-fired Mediterranean grill serving small plates, house-baked flatbread, and natural wine in a warm neighborhood dining room.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navMain" data-bs-offset="120" tabindex="0">
+
+    <!-- Live kitchen status -->
+    <div class="status-bar" id="statusBar">
+        <div class="status-inner">
+            <div><span class="status-dot"></span><span class="status-text">Checking today's hours…</span></div>
+            <div>Reservations: <a href="tel:+15551234567">(555) 123-4567</a></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-ember sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Ember <span>&amp;</span> Olive</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+                aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="nav-link btn-reserve" href="#contact">Reserve a table</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =========================================================
+     HOME
+     ========================================================= -->
+    <section id="home">
+
+        <header class="hero">
+            <div class="container hero-inner">
+                <div class="row">
+                    <div class="col-lg-9 col-xl-8">
+                        <span class="eyebrow">Wood-fired &middot; Small plates &middot; Downtown</span>
+                        <h1 class="display-headline mt-3">Fire.<br>Olive.<br>Table.</h1>
+                        <p class="hero-sub">
+                            A neighborhood grill built around one hearth. We char, smoke, and blister
+                            whatever the market gives us, and pour natural wine to match.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#contact" class="btn btn-brick btn-lg">Reserve a table</a>
+                            <a href="#about" class="btn btn-outline-bone btn-lg">Our story</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="section reveal">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="section-head">
+                            <span class="eyebrow">From the hearth</span>
+                            <h2>A short menu,<br>changed daily.</h2>
+                            <p class="mt-3" style="max-width:38ch;">
+                                We keep the list small so everything on it is worth ordering. Ask your
+                                server what came off the fire in the last hour.
+                            </p>
+                            <a href="#about" class="btn btn-outline-ink mt-2">More about our kitchen</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="menu-item">
+                            <span class="menu-name">Charred octopus</span>
+                            <span class="menu-leader"></span>
+                            <span class="menu-price">$21</span>
+                            <span class="menu-desc">Fingerling potato, smoked paprika, salsa verde.</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="menu-name">Wood-fired flatbread</span>
+                            <span class="menu-leader"></span>
+                            <span class="menu-price">$14</span>
+                            <span class="menu-desc">Whipped feta, honey, chili crisp.</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="menu-name">Lamb skewers</span>
+                            <span class="menu-leader"></span>
+                            <span class="menu-price">$26</span>
+                            <span class="menu-desc">Sumac onion, pickled fresno, mint yogurt.</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="menu-name">Grilled halloumi</span>
+                            <span class="menu-leader"></span>
+                            <span class="menu-price">$13</span>
+                            <span class="menu-desc">Charred grape, walnut, aged balsamic.</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="menu-name">Whole branzino</span>
+                            <span class="menu-leader"></span>
+                            <span class="menu-price">$34</span>
+                            <span class="menu-desc">Preserved lemon, olive, fennel.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section section-dim reveal">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Guest favorites</span>
+                    <h2>What people keep<br>coming back for.</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="dish-card">
+                            <div class="dish-mark">01</div>
+                            <div class="dish-body">
+                                <h3 class="h5">Charred octopus</h3>
+                                <p class="mb-2">Slow braised, finished hot over oak, served with smoked paprika oil.</p>
+                                <span class="dish-price">$21</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="dish-card">
+                            <div class="dish-mark">02</div>
+                            <div class="dish-body">
+                                <h3 class="h5">Lamb skewers</h3>
+                                <p class="mb-2">Marinated 24 hours, grilled to order, mint yogurt on the side.</p>
+                                <span class="dish-price">$26</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="dish-card">
+                            <div class="dish-mark">03</div>
+                            <div class="dish-body">
+                                <h3 class="h5">Whole branzino</h3>
+                                <p class="mb-2">Roasted whole, deboned tableside, dressed with preserved lemon.</p>
+                                <span class="dish-price">$34</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section section-ink reveal">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <div class="quote-mark">&ldquo;</div>
+                        <blockquote class="mb-4">
+                            Every table in the room seemed to be sharing the same plate of flatbread.
+                            It's the kind of neighborhood spot you end up going back to every week.
+                        </blockquote>
+                        <p class="eyebrow mb-0">Downtown Weekly</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section reveal">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="value-icon"><i class="bi bi-geo-alt"></i></div>
+                        <h3 class="h5">Find us</h3>
+                        <p>412 Kiln Street<br>Riverside District</p>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="value-icon"><i class="bi bi-clock"></i></div>
+                        <h3 class="h5">Kitchen hours</h3>
+                        <p>Tue–Thu 5–10pm &middot; Fri–Sat 5–11pm<br>Sun 5–9pm &middot; Closed Mondays</p>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="value-icon"><i class="bi bi-telephone"></i></div>
+                        <h3 class="h5">Reservations</h3>
+                        <p>(555) 123-4567<br><a href="#contact">Book online →</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- =========================================================
+     ABOUT
+     ========================================================= -->
+    <section id="about">
+
+        <header class="section" style="padding-bottom:0;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">Our story</span>
+                        <h2 class="display-headline mt-3" style="font-size:clamp(2.4rem,6vw,4.2rem);">
+                            Built around<br>one hearth.
+                        </h2>
+                        <p class="hero-sub" style="color:var(--ink-soft); max-width:56ch;">
+                            Ember &amp; Olive opened with a single idea: cook everything over live fire,
+                            keep the menu short, and source from growers we actually know.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="section reveal">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <span class="eyebrow">Milestones</span>
+                        <h2 class="mt-2">How we got here</h2>
+                    </div>
+                    <div class="col-lg-7 offset-lg-1">
+                        <div class="timeline mt-4 mt-lg-0">
+                            <div class="timeline-item">
+                                <div class="timeline-year">2015</div>
+                                <p class="mb-0">Started as a weekend fire pit at the Riverside farmers market, grilling
+                                    flatbread for a few dozen regulars.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2018</div>
+                                <p class="mb-0">Opened the doors on Kiln Street with an eight-table dining room and a
+                                    wood-fired hearth built by hand.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2021</div>
+                                <p class="mb-0">Added the back patio and started pressing our own olive oil with a
+                                    grower two hours south.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2024</div>
+                                <p class="mb-0">Brought on Chef Dana Marchetti, who rebuilt the menu around whole-animal
+                                    butchery and seasonal produce.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section section-dim reveal">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">How we cook</span>
+                    <h2>A short list<br>of rules we keep.</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="value-icon"><i class="bi bi-fire"></i></div>
+                        <h3 class="h5">Live fire, always</h3>
+                        <p>Every dish touches the hearth. No fryers, no microwaves, nothing reheated.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="value-icon"><i class="bi bi-basket"></i></div>
+                        <h3 class="h5">Know the grower</h3>
+                        <p>Produce comes from farms within 90 miles, and we can tell you which one.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="value-icon"><i class="bi bi-cup-straw"></i></div>
+                        <h3 class="h5">Small, changing list</h3>
+                        <p>A short menu means nothing sits around. It changes as the seasons do.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section reveal">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">The people</span>
+                    <h2>Meet the team.</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3 team-card">
+                        <div class="team-mark">DM</div>
+                        <h3 class="h5 mb-0">Dana Marchetti</h3>
+                        <p class="eyebrow" style="color:var(--olive);">Executive Chef</p>
+                        <p>Trained in Palermo, cooks entirely off the hearth.</p>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 team-card">
+                        <div class="team-mark">RO</div>
+                        <h3 class="h5 mb-0">Rafi Ostrow</h3>
+                        <p class="eyebrow" style="color:var(--olive);">Sous Chef</p>
+                        <p>Runs the fire station and the daily specials board.</p>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 team-card">
+                        <div class="team-mark">LN</div>
+                        <h3 class="h5 mb-0">Lena Novak</h3>
+                        <p class="eyebrow" style="color:var(--olive);">Wine Director</p>
+                        <p>Builds the natural wine list, glass by glass.</p>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 team-card">
+                        <div class="team-mark">JT</div>
+                        <h3 class="h5 mb-0">Jamal Torres</h3>
+                        <p class="eyebrow" style="color:var(--olive);">General Manager</p>
+                        <p>Keeps the dining room running and the regulars happy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section section-ink reveal">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow" style="color:var(--brass);">A look inside</span>
+                    <h2>The room and the fire.</h2>
+                </div>
+                <div class="row g-3">
+                    <div class="col-6 col-lg-3">
+                        <div class="gallery-tile gt-1"><span>The hearth</span></div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="gallery-tile gt-2"><span>Dining room</span></div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="gallery-tile gt-3"><span>Back patio</span></div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="gallery-tile gt-4"><span>The bar</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- =========================================================
+     CONTACT
+     ========================================================= -->
+    <section id="contact">
+
+        <header class="section" style="padding-bottom:0;">
+            <div class="container">
+                <span class="eyebrow">Get in touch</span>
+                <h2 class="display-headline mt-3" style="font-size:clamp(2.4rem,6vw,4.2rem);">
+                    Let's find you<br>a table.
+                </h2>
+                <p class="hero-sub" style="color:var(--ink-soft); max-width:56ch;">
+                    Send a reservation request below, call the dining room directly, or stop by —
+                    we hold a handful of counter seats for walk-ins every night.
+                </p>
+            </div>
+        </header>
+
+        <div class="section reveal">
+            <div class="container">
+                <div class="row g-5">
+
+                    <div class="col-lg-7">
+                        <form id="contactForm" class="form-ember" novalidate>
+                            <div class="row g-3">
+                                <div class="col-sm-6">
+                                    <label for="contactName" class="form-label">Full name</label>
+                                    <input type="text" class="form-control" id="contactName" required>
+                                    <div class="invalid-feedback">Please tell us your name.</div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="contactEmail" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="contactEmail" required>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="contactPhone" class="form-label">Phone (optional)</label>
+                                    <input type="tel" class="form-control" id="contactPhone">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="contactParty" class="form-label">Party size</label>
+                                    <select class="form-select" id="contactParty" required>
+                                        <option value="" selected disabled>Select…</option>
+                                        <option>1–2 guests</option>
+                                        <option>3–4 guests</option>
+                                        <option>5–6 guests</option>
+                                        <option>7+ guests (call us)</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select a party size.</div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="contactDate" class="form-label">Preferred date</label>
+                                    <input type="date" class="form-control" id="contactDate" required>
+                                    <div class="invalid-feedback">Please choose a date.</div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="contactTime" class="form-label">Preferred time</label>
+                                    <input type="time" class="form-control" id="contactTime" required>
+                                    <div class="invalid-feedback">Please choose a time.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label">Message</label>
+                                    <textarea class="form-control" id="contactMessage" rows="4"
+                                        placeholder="Allergies, special occasions, seating preference…"
+                                        required></textarea>
+                                    <div class="invalid-feedback">Let us know a little about your visit.</div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-brick btn-lg">Send request</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div id="formConfirm" class="alert d-none"
+                            style="display:none; background:var(--olive); color:var(--bone); border:none; border-radius:2px;">
+                            <strong>Request sent.</strong> Thanks — we'll confirm your table by email within a few
+                            hours.
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <h3 class="h5 mb-3">Visit the dining room</h3>
+                        <ul class="list-unstyled info-list">
+                            <li><i class="bi bi-geo-alt"></i><span>412 Kiln Street, Riverside District</span></li>
+                            <li><i class="bi bi-telephone"></i><span><a href="tel:+15551234567">(555)
+                                        123-4567</a></span></li>
+                            <li><i class="bi bi-envelope"></i><span><a
+                                        href="mailto:hello@emberandolive.example">hello@emberandolive.example</a></span>
+                            </li>
+                            <li><i class="bi bi-clock"></i><span>Tue–Thu 5–10pm &middot; Fri–Sat 5–11pm &middot; Sun
+                                    5–9pm &middot; Closed Mon</span></li>
+                        </ul>
+
+                        <div class="map-plate mt-4">
+                            <div>
+                                <i class="bi bi-signpost-2" style="font-size:1.6rem; color:var(--brick);"></i>
+                                <p class="mb-0 mt-2">412 Kiln Street<br>Riverside District</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <a href="#" class="me-3"><i class="bi bi-instagram"></i> Instagram</a>
+                            <a href="#"><i class="bi bi-facebook"></i> Facebook</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>Ember &amp; Olive</h5>
+                    <p class="mt-2">A wood-fired Mediterranean grill in the Riverside District.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5>Site</h5>
+                    <ul class="list-unstyled mt-2">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#about">About</a></li>
+                        <li class="mb-2"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h5>Visit</h5>
+                    <ul class="list-unstyled mt-2">
+                        <li class="mb-2">412 Kiln Street</li>
+                        <li class="mb-2">Riverside District</li>
+                        <li class="mb-2">(555) 123-4567</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Follow</h5>
+                    <ul class="list-unstyled mt-2">
+                        <li class="mb-2"><a href="#"><i class="bi bi-instagram me-2"></i>Instagram</a></li>
+                        <li class="mb-2"><a href="#"><i class="bi bi-facebook me-2"></i>Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                &copy; <span class="js-year"></span> Ember &amp; Olive. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(function () {
+
+            // 1) Live kitchen status bar
+            var hours = {
+                0: { open: 17, close: 21 },  // Sunday
+                1: null,                     // Monday closed
+                2: { open: 17, close: 22 },  // Tuesday
+                3: { open: 17, close: 22 },  // Wednesday
+                4: { open: 17, close: 22 },  // Thursday
+                5: { open: 17, close: 23 },  // Friday
+                6: { open: 17, close: 23 }   // Saturday
+            };
+            var dayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+            function formatHour(h) {
+                var period = h >= 12 ? 'PM' : 'AM';
+                var hr = h % 12;
+                if (hr === 0) { hr = 12; }
+                return hr + ':00 ' + period;
+            }
+
+            function getStatus() {
+                var now = new Date();
+                var day = now.getDay();
+                var decHour = now.getHours() + now.getMinutes() / 60;
+                var today = hours[day];
+
+                if (today && decHour >= today.open && decHour < today.close) {
+                    return { open: true, text: 'Open now — kitchen closes at ' + formatHour(today.close) };
+                }
+                if (today && decHour < today.open) {
+                    return { open: false, text: 'Closed now — opens today at ' + formatHour(today.open) };
+                }
+                for (var i = 1; i <= 7; i++) {
+                    var d = (day + i) % 7;
+                    if (hours[d]) {
+                        var label = (i === 1) ? 'tomorrow' : dayNames[d];
+                        return { open: false, text: 'Closed now — opens ' + label + ' at ' + formatHour(hours[d].open) };
+                    }
+                }
+                return { open: false, text: 'Closed' };
+            }
+
+            function renderStatus() {
+                var $bar = $('#statusBar');
+                if (!$bar.length) { return; }
+                var status = getStatus();
+                $bar.toggleClass('is-closed', !status.open);
+                $bar.find('.status-text').text(status.text);
+            }
+
+            renderStatus();
+            setInterval(renderStatus, 60 * 1000);
+
+            // 2) Navbar shadow after scrolling
+            var $nav = $('.navbar-ember');
+            function updateNavShadow() {
+                $nav.toggleClass('is-scrolled', $(window).scrollTop() > 12);
+            }
+            updateNavShadow();
+            $(window).on('scroll', updateNavShadow);
+
+            $('.navbar-collapse a').on('click', function () {
+                $('.navbar-collapse').collapse('hide');
+            });
+
+            // 3) Reveal sections on scroll
+            var $reveals = $('.reveal');
+            function revealOnScroll() {
+                var viewBottom = $(window).scrollTop() + $(window).height() - 60;
+                $reveals.each(function () {
+                    var $el = $(this);
+                    if (!$el.hasClass('is-visible') && $el.offset().top < viewBottom) {
+                        $el.addClass('is-visible');
+                    }
+                });
+            }
+            revealOnScroll();
+            $(window).on('scroll resize', revealOnScroll);
+
+            // 4) Footer year
+            $('.js-year').text(new Date().getFullYear());
+
+            // 5) Contact form validation
+            var $form = $('#contactForm');
+            if ($form.length) {
+                var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                function validateField($field) {
+                    var val = $.trim($field.val());
+                    var ok = true;
+
+                    if ($field.prop('required') && val === '') {
+                        ok = false;
+                    } else if ($field.attr('type') === 'email' && val !== '' && !emailPattern.test(val)) {
+                        ok = false;
+                    }
+
+                    $field.toggleClass('is-invalid', !ok);
+                    $field.toggleClass('is-valid', ok && val !== '');
+                    return ok;
+                }
+
+                $form.find('.form-control, .form-select').on('blur input', function () {
+                    validateField($(this));
+                });
+
+                $form.on('submit', function (e) {
+                    e.preventDefault();
+                    var formOk = true;
+
+                    $form.find('.form-control[required], .form-select[required]').each(function () {
+                        if (!validateField($(this))) { formOk = false; }
+                    });
+
+                    var $email = $form.find('#contactEmail');
+                    if ($email.length && !validateField($email)) { formOk = false; }
+
+                    var $confirm = $('#formConfirm');
+
+                    if (formOk) {
+                        $form.slideUp(200);
+                        $confirm.stop(true, true).fadeIn(300);
+                    } else {
+                        $confirm.hide();
+                        $form.find('.is-invalid').first().focus();
+                    }
+                });
+            }
+
+        });
+    </script>
+</body>
+
+</html>
